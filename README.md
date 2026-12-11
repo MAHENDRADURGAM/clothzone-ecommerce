@@ -1,5 +1,13 @@
 # ClothZone — Clothing Store
 
+<p align="center">
+  <a href="https://mahendradurgam.infinityfreeapp.com/">
+    <img src="screenshots/clothzone-preview.svg" alt="ClothZone clothing store preview" width="100%">
+  </a>
+</p>
+
+<p align="center"><em>Illustrated preview of the ClothZone storefront · Open the live site above</em></p>
+
 ClothZone is a full-stack clothing store built with PHP and MySQL. Browse products for men, women, and kids, manage a cart and wishlist, and place orders with Razorpay or cash on delivery.
 
 <p align="center">
