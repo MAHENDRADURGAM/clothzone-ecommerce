@@ -1,5 +1,22 @@
 # ClothZone — Clothing Store
 
+## Store screenshots
+
+<p align="center"><img src="screenshots/showcase/01-homepage.jpg" alt="ClothZone homepage" width="100%"></p>
+
+<table>
+  <tr>
+    <td><img src="screenshots/showcase/02-collections.jpg" alt="Clothing collections and trending products" width="100%"></td>
+    <td><img src="screenshots/showcase/03-profile.jpg" alt="Customer profile and orders page, with private details hidden" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/showcase/04-checkout.jpg" alt="ClothZone checkout page" width="100%"></td>
+    <td><img src="screenshots/showcase/05-product.jpg" alt="ClothZone product details page" width="100%"></td>
+  </tr>
+</table>
+
+The profile screenshot hides account and order details for privacy.
+
 ClothZone is a full-stack clothing store built with PHP and MySQL. Browse products for men, women, and kids, manage a cart and wishlist, and place orders with Razorpay or cash on delivery.
 
 <p align="center">
