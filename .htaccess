@@ -1,1 +1,11 @@
 ErrorDocument 404 /clothing/404.php
+
+# Keep existing public PHP URLs working while implementation files live in folders.
+RewriteEngine On
+
+RewriteRule ^(cart|checkout|my_orders|order_details|orders|product_details|products|profile|wishlist)\.php$ store/$1.php [QSA,L]
+RewriteRule ^(login|login_mobile|logout_user|register|signup)\.php$ account/$1.php [QSA,L]
+RewriteRule ^(add_product|admin_dashboard|admin_login|admin_orders|admin_template|admin_users|delete_product|edit_product|logout|orders_list|products_list|remove_product|update_order_tracking|users_list)\.php$ admin/$1.php [QSA,L]
+RewriteRule ^(add_to_cart|add_to_wishlist|remove_from_cart|remove_wishlist|update_qty)\.php$ actions/$1.php [QSA,L]
+RewriteRule ^(payment|payment_success|place_order|place_order_cod)\.php$ payments/$1.php [QSA,L]
+RewriteRule ^(aliexpress_api|check_api|product|search|test_api)\.php$ integrations/$1.php [QSA,L]

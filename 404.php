@@ -1,4 +1,4 @@
-<?php include 'nav.php'; ?>
+<?php include __DIR__ . '/includes/nav.php'; ?>
 <!DOCTYPE html>
 <html>
 <head>
@@ -66,6 +66,6 @@
         <a href="products.php" class="nf-btn nf-secondary">Browse Products</a>
     </div>
 </div>
-<?php include 'footer.php'; ?>
+<?php include __DIR__ . '/includes/footer.php'; ?>
 </body>
 </html>

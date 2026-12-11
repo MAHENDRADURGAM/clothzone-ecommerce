@@ -381,7 +381,7 @@ include 'db.php';
     </style>
 </head>
 <body>
-<?php include 'nav.php'; ?>
+<?php include __DIR__ . '/includes/nav.php'; ?>
 
 <!-- SEASON BANNER -->
 <section class="season-banner">
@@ -593,6 +593,6 @@ window.addEventListener('load', () => {
 });
 </script>
 
-<?php include 'footer.php'; ?>
+<?php include __DIR__ . '/includes/footer.php'; ?>
 </body>
 </html>
