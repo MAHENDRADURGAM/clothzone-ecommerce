@@ -1,10 +1,31 @@
 # ClothZone — Clothing Store
 
+<p align="center">
+  <a href="https://mahendradurgam.infinityfreeapp.com/">
+    <img src="https://mahendradurgam.infinityfreeapp.com/assets/images/s1.png" alt="ClothZone collection banner from the live store" width="100%">
+  </a>
+</p>
+
 ClothZone is a full-stack clothing store built with PHP and MySQL. Browse products for men, women, and kids, manage a cart and wishlist, and place orders with Razorpay or cash on delivery.
 
 <p align="center">
   <a href="https://mahendradurgam.infinityfreeapp.com/"><strong>Open the live store →</strong></a>
 </p>
+
+### Product photos from the live store
+
+<table>
+  <tr>
+    <td align="center"><img src="https://mahendradurgam.infinityfreeapp.com/assets/products/kidhoddie.jpg" alt="Kids hoodie" width="150"><br>Kids hoodie</td>
+    <td align="center"><img src="https://mahendradurgam.infinityfreeapp.com/assets/products/balmain.jpg" alt="Hoodie" width="150"><br>Hoodie</td>
+    <td align="center"><img src="https://mahendradurgam.infinityfreeapp.com/assets/products/downshoulder_tshirt.png" alt="Oversized T-shirt" width="150"><br>Oversized T-shirt</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://mahendradurgam.infinityfreeapp.com/assets/products/jeans.jpg" alt="Black jeans" width="150"><br>Black jeans</td>
+    <td align="center"><img src="https://mahendradurgam.infinityfreeapp.com/assets/products/hoddie.jpg" alt="Hoodie" width="150"><br>Hoodie</td>
+    <td align="center"><img src="https://mahendradurgam.infinityfreeapp.com/assets/products/shorts.webp" alt="Shorts" width="150"><br>Shorts</td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="https://img.shields.io/badge/PHP-Storefront-777BB4?logo=php&logoColor=white" alt="Built with PHP">
@@ -83,3 +104,4 @@ Released under the [MIT License](LICENSE).
 ## Author
 
 [Mahendra Durgam](https://github.com/MAHENDRADURGAM)
+
